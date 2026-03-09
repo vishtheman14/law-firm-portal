@@ -2,11 +2,11 @@ name: Build & Deploy API
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - 'src/LegalDocs.*/**'
   pull_request:
-    branches: [main]
+    branches: [master]
 
 env:
   DOTNET_VERSION: '9.0.x'
