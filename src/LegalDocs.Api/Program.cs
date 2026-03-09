@@ -40,7 +40,7 @@ app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();
 
-// Health check endpoint (no auth required) - used by App Service health probes
+// Health check endpoint (no auth required) — used by App Service health probes
 app.MapGet("/health", () => Results.Ok(new { status = "healthy", timestamp = DateTime.UtcNow }));
 
 // Auto-migrate in development

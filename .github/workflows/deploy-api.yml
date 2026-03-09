@@ -4,7 +4,7 @@ on:
   push:
     branches: [master]
     paths:
-      - 'src/LegalDocs.*/**'
+      - 'src/**'
   pull_request:
     branches: [master]
 
