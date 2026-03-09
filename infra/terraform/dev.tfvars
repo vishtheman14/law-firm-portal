@@ -1,0 +1,11 @@
+environment           = "dev"
+location              = "West US 2"
+sql_admin_login       = "sqladmin"
+sql_admin_password    = "REPLACE_WITH_SECURE_PASSWORD"
+sql_sku               = "S0"
+app_service_sku       = "F1"
+entra_tenant_id       = "YOUR_TENANT_ID"
+entra_api_client_id   = "YOUR_API_CLIENT_ID"
+entra_admin_email     = "admin@yourfirm.onmicrosoft.com"
+entra_admin_object_id = "YOUR_ADMIN_OBJECT_ID"
+cors_origins          = ["http://localhost:4200", "https://app-legaldocs-web-dev.azurewebsites.net"]

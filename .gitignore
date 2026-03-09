@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+deploy.zip
+.terraform/
+*.tfstate*
+.terraform.lock.hcl
+appsettings.Development.json
+*.user
+*.suo
+.vs/
+.idea/
